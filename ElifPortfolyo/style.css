@@ -1,0 +1,384 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #e9e7e3;
+    font-family: 'Patrick Hand', cursive;
+    color: #42304b;
+    padding: 7px;
+}
+
+.container {
+    max-width: 455px;
+    margin: auto;
+    background: #fffdfa;
+    padding: 0 21px 22px;
+    min-height: 100vh;
+}
+
+/* HEADER */
+
+header {
+    height: 28px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #eee9e8;
+    font-family: 'Caveat', cursive;
+    font-size: 10px;
+    font-weight: 700;
+}
+
+header span:last-child {
+    color: #a078a9;
+    font-size: 9px;
+}
+
+/* HERO */
+
+.hero {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 17px 0 14px;
+    gap: 12px;
+}
+
+.hero-content {
+    flex: 1;
+}
+
+.tag {
+    display: inline-block;
+    background: #f2e7f6;
+    color: #9065a0;
+    border-radius: 20px;
+    padding: 3px 8px;
+    font-size: 8px;
+    margin-bottom: 5px;
+}
+
+h1, h2, h3 {
+    font-family: 'Caveat', cursive;
+    font-weight: 700;
+    text-transform: uppercase;
+}
+
+h1 {
+    font-size: 25px;
+    line-height: .95;
+    margin-bottom: 7px;
+}
+
+.hero-content p {
+    font-size: 9px;
+    line-height: 1.4;
+    color: #655b68;
+}
+
+.code-card {
+    width: 108px;
+    min-width: 108px;
+    height: 104px;
+    background: #fcf2c9;
+    border-radius: 12px;
+    padding: 9px;
+    text-align: center;
+}
+
+.code-card small {
+    display: block;
+    text-align: left;
+    font-size: 8px;
+}
+
+.code-icon {
+    font-size: 43px;
+    color: #75408f;
+    line-height: 1.2;
+    margin-top: 8px;
+}
+
+.code-card p {
+    font-size: 11px;
+    color: #75408f;
+}
+
+.code-card .bottom {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 9px;
+}
+
+/* SECTIONS */
+
+section {
+    border-top: 1px solid #eee9e8;
+    padding: 10px 0;
+}
+
+.section-title {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    margin-bottom: 8px;
+}
+
+.number {
+    background: #f1e4f5;
+    color: #9466a0;
+    font-size: 8px;
+    padding: 2px 6px;
+    border-radius: 20px;
+}
+
+h2 {
+    font-size: 16px;
+    line-height: 1;
+}
+
+/* SKILLS */
+
+.grid-4 {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 5px;
+}
+
+.skill {
+    min-height: 49px;
+    padding: 7px 6px;
+    border-radius: 9px;
+}
+
+.purple {
+    background: #f3eaf7;
+}
+
+.yellow {
+    background: #fcf3d1;
+}
+
+.skill small {
+    display: block;
+    font-size: 7px;
+}
+
+.skill h3 {
+    font-size: 12px;
+}
+
+.skill p {
+    font-size: 8px;
+    line-height: 1.2;
+}
+
+/* PHILOSOPHY */
+
+.philosophy {
+    border: 2px dotted #b9a0d0;
+    background: #f4eafa;
+    padding: 9px;
+    margin: 1px 0;
+    outline: 2px solid #a5d7f8;
+    outline-offset: 19px;
+}
+
+.philosophy-inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 5px;
+}
+
+.philosophy h3 {
+    font-size: 11px;
+}
+
+.philosophy p {
+    font-size: 11px;
+    font-weight: bold;
+}
+
+.philosophy small {
+    font-size: 8px;
+}
+
+.philosophy strong {
+    background: #fff0bc;
+    padding: 6px 9px;
+    border-radius: 9px;
+    font-size: 10px;
+    font-weight: normal;
+    white-space: nowrap;
+}
+
+/* LEARNING */
+
+.learning-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 6px;
+}
+
+.learning-card {
+    padding: 10px;
+    border-radius: 10px;
+    min-height: 90px;
+}
+
+.learning-card h3 {
+    font-size: 11px;
+    margin: 4px 0;
+}
+
+.learning-card p {
+    font-size: 9px;
+    line-height: 1.35;
+}
+
+.learning-card small {
+    font-size: 8px;
+}
+
+/* PORTFOLIO */
+
+.portfolio {
+    background: #efe1f5;
+    border-radius: 11px;
+    padding: 10px;
+}
+
+.portfolio-content {
+    display: flex;
+    justify-content: space-between;
+    gap: 8px;
+    align-items: center;
+}
+
+.portfolio h3 {
+    font-size: 14px;
+    margin: 4px 0;
+}
+
+.portfolio p {
+    font-size: 9px;
+    line-height: 1.35;
+}
+
+.portfolio-tags {
+    display: flex;
+    gap: 4px;
+    margin-top: 6px;
+}
+
+.portfolio-tags span {
+    background: #fff;
+    border: 1px solid #e2cce9;
+    border-radius: 20px;
+    padding: 2px 7px;
+    font-size: 7px;
+}
+
+.project-list {
+    background: #fcf1c5;
+    border-radius: 9px;
+    min-width: 100px;
+    padding: 9px;
+    font-size: 9px;
+    line-height: 1.7;
+}
+
+/* PROCESS */
+
+.process-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 6px;
+}
+
+.process-card {
+    min-height: 82px;
+    padding: 9px;
+    border-radius: 9px;
+}
+
+.process-card h3 {
+    font-size: 12px;
+    margin: 4px 0;
+}
+
+.process-card p {
+    font-size: 9px;
+    line-height: 1.3;
+}
+
+/* GOALS */
+
+.goals {
+    background: #fcf3d2;
+    border-radius: 10px;
+    padding: 7px 9px;
+}
+
+.goal {
+    display: grid;
+    grid-template-columns: 25px 85px 1fr;
+    align-items: center;
+    gap: 5px;
+    padding: 4px 0;
+    border-bottom: 1px solid #f2e8c4;
+    font-size: 9px;
+}
+
+.goal:last-child {
+    border-bottom: none;
+}
+
+.goal-number {
+    background: white;
+    border-radius: 20px;
+    text-align: center;
+    padding: 2px;
+    color: #9472a0;
+}
+
+.goal strong {
+    font-weight: normal;
+}
+
+.goal p {
+    font-size: 8px;
+    line-height: 1.2;
+    color: #665c56;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 380px) {
+    .container {
+        padding-left: 14px;
+        padding-right: 14px;
+    }
+
+    h1 {
+        font-size: 22px;
+    }
+
+    .code-card {
+        width: 95px;
+        min-width: 95px;
+    }
+
+    .grid-4 {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .goal {
+        grid-template-columns: 23px 75px 1fr;
+    }
+}
