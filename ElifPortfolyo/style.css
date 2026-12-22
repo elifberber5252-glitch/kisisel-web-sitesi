@@ -1,10 +1,17 @@
 
-/* GENEL AYARLAR */
+/* =========================
+   GENEL AYARLAR
+========================= */
 
 * {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+html {
+    scroll-padding-top: 100px;
 }
 
 body {
@@ -24,7 +31,9 @@ body {
     box-shadow: 0 5px 25px rgba(70, 50, 70, 0.06);
 }
 
-/* HEADER */
+/* =========================
+   HEADER
+========================= */
 
 .header {
     min-height: 55px;
@@ -38,12 +47,74 @@ body {
     font-weight: 700;
 }
 
+.logo {
+    text-decoration: none;
+    color: #75408f;
+    font-size: 22px;
+}
+
 .header span:last-child {
     color: #a078a9;
     font-size: 14px;
 }
 
-/* HERO */
+/* =========================
+   NAVBAR
+========================= */
+
+.navbar {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+
+    width: calc(100% + 90px);
+    margin-left: -45px;
+    padding: 12px 20px;
+
+    background: rgba(255, 253, 250, 0.97);
+    border-bottom: 1px solid #eadfed;
+    box-shadow: 0 4px 12px rgba(66, 48, 75, 0.07);
+
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+}
+
+.nav-link {
+    color: #65536c;
+    text-decoration: none;
+
+    font-family: 'Patrick Hand', cursive;
+    font-size: 14px;
+
+    padding: 9px 12px;
+    border-radius: 20px;
+
+    white-space: nowrap;
+    transition: all 0.25s ease;
+}
+
+.nav-link:hover {
+    background: #f1e4f5;
+    color: #75408f;
+    transform: translateY(-2px);
+}
+
+/* =========================
+   BÖLÜM KAYDIRMA
+========================= */
+
+section[id] {
+    scroll-margin-top: 85px;
+}
+
+/* =========================
+   HERO / ANA SAYFA
+========================= */
 
 .hero {
     display: flex;
@@ -86,16 +157,40 @@ h1 {
     max-width: 540px;
 }
 
-/* CODE CARD */
+.main-button {
+    display: inline-block;
+    margin-top: 18px;
+    padding: 10px 20px;
+
+    background: #75408f;
+    color: white;
+
+    text-decoration: none;
+    border-radius: 25px;
+    font-size: 14px;
+
+    transition: 0.25s;
+}
+
+.main-button:hover {
+    background: #a078a9;
+    transform: translateY(-3px);
+}
+
+/* =========================
+   CODE CARD
+========================= */
 
 .code-card {
     width: 190px;
     min-width: 190px;
     height: 190px;
+
     background: #fcf2c9;
     border-radius: 18px;
     padding: 17px;
     text-align: center;
+
     transform: rotate(2deg);
 }
 
@@ -123,7 +218,9 @@ h1 {
     margin-top: 12px;
 }
 
-/* SECTIONS */
+/* =========================
+   GENEL BÖLÜMLER
+========================= */
 
 section {
     border-top: 1px solid #eee9e8;
@@ -150,7 +247,9 @@ h2 {
     line-height: 1;
 }
 
-/* RENKLER */
+/* =========================
+   RENKLER
+========================= */
 
 .purple {
     background: #f3eaf7;
@@ -160,7 +259,51 @@ h2 {
     background: #fcf3d1;
 }
 
-/* SKILLS */
+/* =========================
+   HAKKIMDA
+========================= */
+
+.about-card {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+
+    padding: 22px;
+    background: #f4eafa;
+    border-radius: 14px;
+    border-left: 4px solid #b99acb;
+}
+
+.about-icon {
+    width: 65px;
+    height: 65px;
+    min-width: 65px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background: #fff0bc;
+    color: #75408f;
+    border-radius: 50%;
+
+    font-size: 35px;
+}
+
+.about-card h3 {
+    font-size: 23px;
+    margin-bottom: 8px;
+}
+
+.about-card p {
+    font-size: 15px;
+    line-height: 1.6;
+    margin-bottom: 8px;
+}
+
+/* =========================
+   YETENEKLER
+========================= */
 
 .grid-4 {
     display: grid;
@@ -194,15 +337,19 @@ h2 {
     line-height: 1.4;
 }
 
-/* PHILOSOPHY */
+/* =========================
+   TASARIM FELSEFESİ
+========================= */
 
 .philosophy {
     border: 2px dotted #b9a0d0;
     background: #f4eafa;
     padding: 22px;
     border-radius: 13px;
+
     outline: 2px solid #a5d7f8;
     outline-offset: 5px;
+
     margin: 8px 3px;
 }
 
@@ -237,35 +384,9 @@ h2 {
     white-space: nowrap;
 }
 
-/* LEARNING */
-
-.learning-grid {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 15px;
-}
-
-.learning-card {
-    padding: 20px;
-    border-radius: 13px;
-    min-height: 160px;
-}
-
-.learning-card h3 {
-    font-size: 21px;
-    margin: 8px 0;
-}
-
-.learning-card p {
-    font-size: 15px;
-    line-height: 1.5;
-}
-
-.learning-card small {
-    font-size: 12px;
-}
-
-/* PORTFOLIO */
+/* =========================
+   PROJELER
+========================= */
 
 .portfolio {
     background: #efe1f5;
@@ -318,7 +439,91 @@ h2 {
     line-height: 1.9;
 }
 
-/* PROCESS */
+/* =========================
+   SERTİFİKALAR
+========================= */
+
+.certificate-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+}
+
+.certificate-card {
+    padding: 20px;
+    border-radius: 14px;
+    transition: transform 0.25s ease;
+}
+
+.certificate-card:hover {
+    transform: translateY(-4px);
+}
+
+.certificate-icon {
+    font-size: 35px;
+    color: #75408f;
+    margin-bottom: 8px;
+}
+
+.certificate-card small {
+    font-size: 12px;
+}
+
+.certificate-card h3 {
+    font-size: 23px;
+    margin: 7px 0;
+}
+
+.certificate-card p {
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+.certificate-status {
+    display: inline-block;
+    margin-top: 12px;
+    padding: 5px 10px;
+
+    background: rgba(255,255,255,0.7);
+    color: #856b8e;
+
+    border-radius: 20px;
+    font-size: 12px;
+}
+
+/* =========================
+   ÖĞRENME YOLCULUĞU
+========================= */
+
+.learning-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+}
+
+.learning-card {
+    padding: 20px;
+    border-radius: 13px;
+    min-height: 160px;
+}
+
+.learning-card h3 {
+    font-size: 21px;
+    margin: 8px 0;
+}
+
+.learning-card p {
+    font-size: 15px;
+    line-height: 1.5;
+}
+
+.learning-card small {
+    font-size: 12px;
+}
+
+/* =========================
+   TASARIM SÜRECİ
+========================= */
 
 .process-grid {
     display: grid;
@@ -342,7 +547,9 @@ h2 {
     line-height: 1.5;
 }
 
-/* GOALS */
+/* =========================
+   HEDEFLER
+========================= */
 
 .goals {
     background: #fcf3d2;
@@ -355,6 +562,7 @@ h2 {
     grid-template-columns: 40px 150px 1fr;
     align-items: center;
     gap: 12px;
+
     padding: 12px 0;
     border-bottom: 1px solid #f2e8c4;
     font-size: 15px;
@@ -382,30 +590,104 @@ h2 {
     color: #665c56;
 }
 
-/* FOOTER */
+/* =========================
+   İLETİŞİM
+========================= */
+
+.contact-card {
+    text-align: center;
+    background: #f3eaf7;
+
+    border: 2px dotted #b9a0d0;
+    border-radius: 15px;
+
+    padding: 30px 20px;
+}
+
+.contact-decoration {
+    font-size: 40px;
+    color: #a078a9;
+    margin-bottom: 5px;
+}
+
+.contact-card h3 {
+    font-size: 27px;
+    margin-bottom: 10px;
+}
+
+.contact-card p {
+    max-width: 500px;
+    margin: auto;
+    font-size: 15px;
+    line-height: 1.6;
+}
+
+.contact-note {
+    display: inline-block;
+    margin-top: 18px;
+    background: #fff0bc;
+    padding: 8px 15px;
+    border-radius: 20px;
+    font-size: 13px;
+}
+
+/* =========================
+   FOOTER
+========================= */
 
 footer {
     border-top: 1px solid #eee9e8;
-    padding: 20px 0;
+    padding: 22px 0;
     text-align: center;
     color: #9472a0;
 }
 
 footer p {
-    font-size: 16px;
+    font-family: 'Caveat', cursive;
+    font-size: 23px;
+    font-weight: bold;
 }
 
 footer small {
     font-size: 13px;
 }
 
-/* TABLET */
+.back-top {
+    display: block;
+    margin-top: 12px;
+
+    color: #75408f;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.back-top:hover {
+    text-decoration: underline;
+}
+
+/* =========================
+   TABLET
+========================= */
 
 @media (max-width: 700px) {
 
     .container {
         padding-left: 25px;
         padding-right: 25px;
+    }
+
+    .navbar {
+        width: calc(100% + 50px);
+        margin-left: -25px;
+
+        justify-content: flex-start;
+        overflow-x: auto;
+        scrollbar-width: thin;
+    }
+
+    .nav-link {
+        font-size: 13px;
+        padding: 8px 10px;
     }
 
     .grid-4 {
@@ -436,7 +718,9 @@ footer small {
 
 }
 
-/* TELEFON */
+/* =========================
+   TELEFON
+========================= */
 
 @media (max-width: 480px) {
 
@@ -453,9 +737,25 @@ footer small {
         font-size: 13px;
     }
 
+    .logo {
+        font-size: 18px;
+    }
+
     .header span:last-child {
         font-size: 10px;
         text-align: right;
+    }
+
+    .navbar {
+        width: calc(100% + 30px);
+        margin-left: -15px;
+        padding: 9px 10px;
+        gap: 3px;
+    }
+
+    .nav-link {
+        font-size: 12px;
+        padding: 8px 10px;
     }
 
     .hero {
@@ -507,6 +807,27 @@ footer small {
         font-size: 20px;
     }
 
+    .about-card {
+        align-items: flex-start;
+        padding: 15px;
+        gap: 12px;
+    }
+
+    .about-icon {
+        width: 40px;
+        height: 40px;
+        min-width: 40px;
+        font-size: 23px;
+    }
+
+    .about-card h3 {
+        font-size: 19px;
+    }
+
+    .about-card p {
+        font-size: 13px;
+    }
+
     .grid-4 {
         grid-template-columns: repeat(2, minmax(0, 1fr));
         gap: 8px;
@@ -532,6 +853,14 @@ footer small {
     .philosophy strong {
         white-space: normal;
         font-size: 13px;
+    }
+
+    .certificate-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .certificate-card {
+        padding: 16px;
     }
 
     .learning-grid {
@@ -568,15 +897,30 @@ footer small {
         grid-column: 2;
     }
 
+    .contact-card {
+        padding: 22px 13px;
+    }
+
+    .contact-card h3 {
+        font-size: 23px;
+    }
+
 }
 
-/* ÇOK KÜÇÜK EKRANLAR */
+/* =========================
+   ÇOK KÜÇÜK EKRANLAR
+========================= */
 
 @media (max-width: 350px) {
 
     .container {
         padding-left: 11px;
         padding-right: 11px;
+    }
+
+    .navbar {
+        width: calc(100% + 22px);
+        margin-left: -11px;
     }
 
     .hero {
